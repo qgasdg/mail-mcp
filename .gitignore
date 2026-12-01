@@ -1,0 +1,10 @@
+# 실행 기록·로그 (메일 제목·보낸 사람이 담긴다). daily/state, daily/logs도 포함
+state/
+logs/
+.venv/
+__pycache__/
+.DS_Store
+
+# 개인정보(메일 주소, 이름·장학·목표)가 담긴 실제 설정. 저장소에는 *.example.* 만 올린다
+accounts.json
+prompt.md

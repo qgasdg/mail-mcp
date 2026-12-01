@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.yyt.daily-brief</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/zsh</string>
+        <string>/Users/yyt/Workspace/mail-mcp/daily/run.sh</string>
+    </array>
+
+    <!-- 로그인 때 한 번 + 18:30 + 매시간(실패 재시도용).
+         18:30 전이거나 오늘 이미 성공했으면 스크립트가 바로 끝낸다.
+         메일(com.yyt.mail-triage)·공지(com.yyt.inha-notice) 예약을 대신한다 -->
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>18</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/yyt/Workspace/mail-mcp/daily/logs/launchd.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/yyt/Workspace/mail-mcp/daily/logs/launchd.log</string>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mail": {
+      "type": "stdio",
+      "command": "/Users/yyt/Workspace/mail-mcp/.venv/bin/python",
+      "args": ["/Users/yyt/Workspace/mail-mcp/server.py"]
+    }
+  }
+}

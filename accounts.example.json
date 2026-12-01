@@ -1,0 +1,43 @@
+[
+  {
+    "key": "naver",
+    "label": "네이버",
+    "host": "imap.naver.com",
+    "port": 993,
+    "user": "you@naver.com",
+    "folders": [
+      {
+        "imap": "INBOX",
+        "label": "받은메일함"
+      },
+      {
+        "imap": "&zK2tbAC3rLDIHA-",
+        "label": "청구·결제"
+      },
+      {
+        "imap": "&znTTmA-",
+        "label": "카페"
+      }
+    ],
+    "auto_read_folders": [
+      {
+        "imap": "&1QS4XLqowVg-",
+        "label": "프로모션"
+      }
+    ]
+  },
+  {
+    "key": "gmail",
+    "label": "구글",
+    "host": "imap.gmail.com",
+    "port": 993,
+    "user": "you@gmail.com"
+  },
+  {
+    "key": "inha",
+    "label": "인하대",
+    "host": "imap.gmail.com",
+    "port": 993,
+    "user": "you@inha.edu"
+  }
+]
